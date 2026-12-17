@@ -1,15 +1,16 @@
-// Iced matcha latte in grams: balanced 1:10 matcha-to-water whisk,
-// milk layered under a slow pour so the green floats, one sharp tip.
+// Iced matcha latte in grams: 3 g ceremonial matcha whisked 1:15
+// with 75°C water, honey dissolved in the warm matcha, then layered
+// slowly over 160 g cold milk and ice so the green floats.
 // Gate: UTF-8 text of 1-500 characters written to entry.txt.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const recipe = [
   "Iced Matcha Latte (1 glass)",
-  "4 g ceremonial matcha, 40 g water at 75°C, 8 g honey, 140 g cold milk, 80 g ice.",
-  "Sift matcha into a bowl, add water, whisk in a fast W motion 20 seconds until frothy with no lumps; stir in honey.",
-  "Fill a glass with ice, pour in milk, then pour matcha slowly over the back of a spoon so it layers on top. Stir before drinking.",
-  "Tip: never use boiling water — 75°C keeps matcha sweet and bright instead of bitter; 1:10 matcha-to-water is the ratio to remember.",
+  "3 g ceremonial matcha, 45 g water at 75°C, 10 g honey, 160 g cold milk, 80 g ice.",
+  "Sift matcha into a bowl, add water, whisk fast in a W motion 20 seconds until frothy, no lumps; stir in honey to dissolve.",
+  "Fill glass with ice, pour in milk, then pour matcha slowly over a spoon's back so it layers. Stir before drinking.",
+  "Tip: never boiling water — 75°C keeps matcha sweet and bright; ratios 1:15 matcha:water and 3:160 matcha:milk balance strength, no bitterness.",
 ].join("\n");
 
 if (recipe.length > 500) throw new Error(`recipe is ${recipe.length} chars, gate is 500`);

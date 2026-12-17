@@ -4,13 +4,15 @@
 [![rank](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/asmil-yul/makefun-matcha-latte/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 [![reward](https://make.fun/badge/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0/asmil-yul/makefun-matcha-latte/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-perfect-iced-matcha-latte-in-grams-115b8fd0)
 
-A short iced matcha latte recipe in grams: 4 g matcha whisked 1:10 with 75C water, layered over milk and ice, with the temperature tip that keeps it sweet.
+A short iced matcha latte recipe weighed in grams: 3 g ceremonial matcha whisked 1:15 with 45 g water at 75°C, 10 g honey dissolved in, layered over 160 g cold milk and 80 g ice. The temperature and ratio tip keeps it sweet instead of bitter.
 
 ## Run it
 
 ```sh
 node main.ts
 ```
+
+Writes `entry.txt` (under 500 characters) to `$MAKEFUN_OUTPUT_DIR` or `/output`.
 
 ---
 
